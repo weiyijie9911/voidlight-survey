@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>VOIDLIGHT — Survey the Shattered Belt</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #03050c;
+    color: #dfe9ff;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 96vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #05070f;
+    border: 1px solid rgba(140, 190, 255, 0.35);
+    box-shadow: 0 0 48px rgba(60, 90, 180, 0.25);
+    cursor: crosshair;
+  }
+  p {
+    margin: 0;
+    font-size: 13px;
+    color: #8fa3c8;
+    text-align: center;
+    max-width: 1280px;
+  }
+  p b { color: #dfe9ff; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p><b>W / ↑</b> thrust &nbsp;·&nbsp; <b>A D</b> steer &nbsp;·&nbsp; <b>Shift</b> boost &nbsp;·&nbsp; <b>Mouse</b> aim, <b>click / Space</b> fire &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> mute</p>
+<p>Survey all six worlds of the Shattered Belt, then dock at Hearthgate before the ion storm arrives. No network, no account — the whole game is in this folder.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
