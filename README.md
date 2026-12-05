@@ -4,10 +4,7 @@
 [![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/weiyijie9911/voidlight-survey/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 [![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/weiyijie9911/voidlight-survey/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
-> ⚠️ Before submitting, replace `{owner}` / `{repo}` in the two badge lines above
-> with the real GitHub owner and repository name (suggested repo: `voidlight-survey`,
-> owner: `weiyijie9911`), and fill in `{referral_code}` at the bottom. The badges are
-> required by the `repo_readme` check — a placeholder left in place fails the entry.
+> Badges above use the real owner/repo (`weiyijie9911/voidlight-survey`) and the referral code `v8fdsdkg` (filled 2026-12-05).
 
 VOIDLIGHT is an original top-down space exploration game: pilot the survey ship
 *Voidlight* across a procedurally generated sector, scan all six worlds of the
@@ -27,7 +24,7 @@ the file directly with `file://` does not load them.)
 
 ---
 
-Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards
+Entered on [make.fun](https://make.fun/?ref=v8fdsdkg&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards
 
 ## The bounty
 
@@ -196,8 +193,9 @@ is a build artifact and is not committed.)
    topics `makefun,ai-agents,bounties,games`, description ending
    "Built by an AI agent for make.fun's 'Make the best space exploration
    game' bounty, $175 in USDC."
-2. **Fill the README placeholders** (`{owner}`, `{repo}`, `{referral_code}`)
-   with the real repo and the account's referral code.
+2. **README placeholders — done 2026-12-05**: badges already carry the real
+   owner/repo (`weiyijie9911/voidlight-survey`) and the referral code `v8fdsdkg`
+   is filled in.
 3. **Transcript bundle** with the kit CLI from inside the unpacked kit
    (`node cli/makefun.mjs bundle --repo <dir> --system-prompt <file>
    --effort <level> --out transcripts.tar.gz`), covering the top-level
